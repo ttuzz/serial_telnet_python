@@ -1,0 +1,19 @@
+{
+  "serial": {
+    "port": "COM10",
+    "baudrate": "115200",
+    "databits": "8",
+    "parity": "None",
+    "stopbits": "1"
+  },
+  "telnet": {
+    "host": "kts-plasma-020.local",
+    "port": 2323
+  },
+  "display": {
+    "incoming_hex": false,
+    "incoming_timestamp": true,
+    "outgoing_hex": false,
+    "outgoing_timestamp": true
+  }
+}
